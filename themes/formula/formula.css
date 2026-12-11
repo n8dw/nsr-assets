@@ -69,7 +69,7 @@ body {
 .pageHeader .product {
     max-width: 300px;
     width: max-content;
-    height: 55px;
+    height: 100px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -609,6 +609,46 @@ body {
     border-radius: 10px;
 }
 
+/* Menu Tab Dots */
+.headerNavTabs {
+    width: max-content;
+    height: max-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10px;
+    flex-wrap: wrap;
+    row-gap: 10px;
+}
+
+.navTabBtn {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--color-900);
+    border-radius: 100%;
+    background-color: var(--color-800);
+    transition: 0.4s;
+}
+
+.navTabBtn:hover {
+    border-color: var(--color-400);
+    border-style: solid;
+    color: var(--color-100);
+    box-shadow: 0px 0px 20px -10px;
+    transition: 0.8s;
+}
+
+.navTabBtn img {
+    height: 50%;
+}
+
+
 /* MOBILE STYLES */
 @media only screen and (max-width: 800px) {
     .megaButton {
@@ -623,8 +663,22 @@ body {
         display: none;
     }
 
+    .pageHeader {
+        height: 75px;
+    }
+
     .pageHeader .product {
         max-width: unset;
         justify-content: center;
+        height: 55px;
+    }
+
+    .navTabBtn {
+        height: 35px;
+        width: 35px;
+    }
+
+    .navTabBtn {
+        height: 15px;
     }
 }
