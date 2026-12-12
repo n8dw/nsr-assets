@@ -1,37 +1,60 @@
-/* OSD Palette - Monochrome */
-/* 2026-10-14 */
+/* OSD Palette - PRIMARY */
+/* 2026-05-21 */
 
 /* Fonts */
 /* Exo */
+/*
 @font-face {
   font-family: 'Exo';
-  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.5/font/Exo/Exo.woff2') format('woff2-variations');
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/Exo/Exo.woff2') format('woff2-variations');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 /* Stack Sans Notch */
+/*
 @font-face {
   font-family: 'Stack Sans Notch';
-  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.5/font/StackSansNotch/StackSansNotch.woff2') format('woff2-variations');
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/StackSansNotch/StackSansNotch.woff2') format('woff2-variations');
   font-weight: 100 900; 
   font-style: normal;
   font-display: swap;
 }
 
 /* Victor Mono */
+/*
 @font-face {
   font-family: 'Victor Mono';
-  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.5/font/VictorMono/VictorMono.woff2') format('woff2-variations');
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/VictorMono/VictorMono.woff2') format('woff2-variations');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
+/* Source Code Pro */
+/*
 @font-face {
   font-family: 'Source Code Pro';
-  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.5/font/SourceCodePro/SourceCodePro.woff2') format('woff2-variations');
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/SourceCodePro/SourceCodePro.woff2') format('woff2-variations');
+}
+
+/* 42 Dot Sans */
+@font-face {
+  font-family: '42 Dot Sans';
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/42DotSans/42DotSans.woff2') format('woff2-variations');
+}
+
+/* Panchi Mono */
+@font-face {
+  font-family: 'Panchi Mono';
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/PanchiMono/PanchiMono.woff2') format('woff2-variations');
+}
+
+/* Vend Sans */
+@font-face {
+  font-family: 'Vend Sans';
+  src: url('https://cdn.jsdelivr.net/gh/n8dw/nsr-assets@1.0.21/font/VendSans/VendSans.woff2') format('woff2-variations');
 }
 
 /* Variables */
@@ -47,7 +70,7 @@
   --color-800: #272924;
   --color-900: #161914;
   --color-950: #0a0c09;
-  --font-primary: 'Stack Sans Notch', sans-serif;
-  --font-secondary: 'Exo', sans-serif;
-  --font-mono: 'Source Code Pro', monospace;
+  --font-primary: 'Vend Sans', sans-serif;
+  --font-secondary: '42 Dot Sans', sans-serif;
+  --font-mono: 'Panchi Mono', monospace;
 }
