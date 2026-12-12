@@ -731,7 +731,7 @@ body {
     font-size: 5rem;
     font-weight: 200;
     letter-spacing: -0.07em;
-    line-height: 0.75;
+    line-height: 0.92;
     color: var(--color-200);
     margin: unset;
     text-align: left;
@@ -781,7 +781,7 @@ body {
     font-weight: 200;
     color: var(--color-200);
     margin: unset;
-    line-height: 0.8;
+    line-height: 0.92;
     
 }
 
